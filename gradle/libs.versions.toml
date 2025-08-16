@@ -1,0 +1,80 @@
+[versions]
+agp = "8.1.1"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+appcompat = "1.7.1"
+material = "1.12.0"
+activity = "1.8.2"
+constraintlayout = "2.2.1"
+legacySupport = "1.0.0"
+multidex = "2.0.1"
+cardview = "1.0.0"
+retrofit = "2.9.0"
+gson = "2.11.0"
+okhttp = "4.12.0"
+commonsIo = "2.15.1"
+netty = "4.1.107.Final"
+glide = "4.16.0"
+butterknife = "10.2.3"
+filament = "1.17.1"
+junitJupiter = "5.10.2"
+testng = "7.9.0"
+navigation = "2.8.2"
+zxingEmbedded = "4.3.0"
+zxingCore = "3.5.3"
+phonepe = "0.1.5"
+passcodeview = "0.1.2"
+pinview = "1.4.4"
+playAdsIdentifier = "18.1.0"
+volley = "1.2.1"
+gifDrawable = "1.2.29"
+
+[libraries]
+# Core AndroidX
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+legacy-support = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupport" }
+multidex = { group = "androidx.multidex", name = "multidex", version.ref = "multidex" }
+cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
+pinview = { module = "com.chaos.view:pinview", version.ref = "pinview" }
+# Networking & JSON
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+commons-io = { group = "commons-io", name = "commons-io", version.ref = "commonsIo" }
+netty-all = { group = "io.netty", name = "netty-all", version.ref = "netty" }
+
+# UI Libraries
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+glide-compiler = { group = "com.github.bumptech.glide", name = "compiler", version.ref = "glide" }
+butterknife = { group = "com.jakewharton", name = "butterknife", version.ref = "butterknife" }
+butterknife-compiler = { group = "com.jakewharton", name = "butterknife-compiler", version.ref = "butterknife" }
+filament-android = { group = "com.google.ar.sceneform", name = "filament-android", version.ref = "filament" }
+gif-drawable = { group = "pl.droidsonroids.gif", name = "android-gif-drawable", version.ref = "gifDrawable" }
+
+# Testing
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junitJupiter" }
+testng = { group = "org.testng", name = "testng", version.ref = "testng" }
+
+# Navigation
+navigation-fragment = { group = "androidx.navigation", name = "navigation-fragment", version.ref = "navigation" }
+navigation-ui = { group = "androidx.navigation", name = "navigation-ui", version.ref = "navigation" }
+
+# Barcode & Payment
+zxing-embedded = { group = "com.journeyapps", name = "zxing-android-embedded", version.ref = "zxingEmbedded" }
+zxing-core = { group = "com.google.zxing", name = "core", version.ref = "zxingCore" }
+
+# Google Services
+play-ads-identifier = { group = "com.google.android.gms", name = "play-services-ads-identifier", version.ref = "playAdsIdentifier" }
+volley = { group = "com.android.volley", name = "volley", version.ref = "volley" }
+
+[plugins]
+android-application = { id = "com.android.application", version = "8.3.2" }
+

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="-20dp">
+
+    <!-- Lock Icon -->
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="180dp"
+        android:src="@drawable/ic_lock_white"
+        android:layout_marginBottom="10dp"
+        app:tint="#FFFFFF" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Passcode"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Passcode Dots -->
+    <LinearLayout
+        android:id="@+id/passcodeDots"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/dot_empty"
+            android:layout_margin="5dp" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/dot_empty"
+            android:layout_margin="5dp" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/dot_empty"
+            android:layout_margin="5dp" />
+
+        <View
+            android:id="@+id/dot4"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/dot_empty"
+            android:layout_margin="5dp" />
+    </LinearLayout>
+
+    <!-- Keypad -->
+    <GridLayout
+        android:id="@+id/keypad"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:layout_marginTop="130dp"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:columnCount="3"
+        android:rowCount="4">
+
+        <!-- Numbers -->
+        <Button style="@style/KeyButton" android:text="1" />
+
+        <Button
+            style="@style/KeyButton"
+            android:layout_height="100dp"
+            android:text="2" />
+        <Button style="@style/KeyButton" android:text="3" />
+        <Button style="@style/KeyButton" android:text="4" />
+        <Button style="@style/KeyButton" android:text="5" />
+        <Button style="@style/KeyButton" android:text="6" />
+        <Button style="@style/KeyButton" android:text="7" />
+        <Button style="@style/KeyButton" android:text="8" />
+        <Button style="@style/KeyButton" android:text="9" />
+        <Button style="@style/KeyButton" android:text="←" />
+        <Button style="@style/KeyButton" android:text="0" />
+        <Button style="@style/KeyButton" android:text="✓" />
+    </GridLayout>
+
+</LinearLayout>

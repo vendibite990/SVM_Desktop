@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/SkyBlue"
+    app:cardCornerRadius="30dp"
+    app:cardElevation="3dp"
+    android:layout_gravity="center"
+    app:cardUseCompatPadding="true">
+
+    <RelativeLayout
+        android:layout_width="500dp"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:padding="20dp">
+
+        <!-- Dish 1 -->
+        <LinearLayout
+            android:id="@+id/linearstock1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:text="COW 250ML : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/timecow250"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="-300dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/times"
+                android:text="MILK TIME CALIBRATION"
+                android:textColor="@color/black"
+                android:textSize="25dp" />
+        </LinearLayout>
+
+        <!-- Dish 2 -->
+        <LinearLayout
+            android:id="@+id/linearstock2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock1"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="COW 500ML : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/timecow500"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Dish 3 -->
+        <LinearLayout
+            android:id="@+id/linearstock3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock2"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="COW 1000ML : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/timecow1000"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Dish 4 -->
+        <LinearLayout
+            android:id="@+id/linearstock4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock3"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="BUFFALO 250ML : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/timebuffalo250"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Dish 5 -->
+        <LinearLayout
+            android:id="@+id/linearstock5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock4"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="BUFFALO 500ML : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/timebuffalo500"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Dish 6 -->
+        <LinearLayout
+            android:id="@+id/linearstock6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock5"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="BUFFALO 1000ML : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/timebuffalo1000"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Dish 7 -->
+        <LinearLayout
+            android:id="@+id/linearstock7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock6"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="CURD MILK : "
+                android:textColor="@android:color/black"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/curd_milk"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:gravity="center"
+                android:hint="Time"
+                android:inputType="numberDecimal"
+                android:textColor="@color/Black"
+                android:textColorHint="@color/Gray"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/savetime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearstock7"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/Green"
+            android:text="Save"
+            android:textColor="#fff"
+            android:textSize="26sp" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

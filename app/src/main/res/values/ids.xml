@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btn0" type="id" />
+    <item name="passcodeInput" type="id" />
+    <item name="btnDel" type="id" />
+    <item name="btn7" type="id" />
+    <item name="btn8" type="id" />
+    <item name="btn9" type="id" />
+    <item name="btnOk" type="id" />
+    <item name="titleText" type="id" />
+    <item name="lockIcon" type="id" />
+</resources>
